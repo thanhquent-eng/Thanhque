@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn tập tuyển sinh 10 – Cô Quế</title><meta name="description" content="Đề luyện Toán 9 và chuyên đề Viète, lời giải và tự chấm theo từng bước.">
+<link rel="stylesheet" href="style.css"><script defer src="bank.js"></script><script defer src="app.js"></script></head>
+<body><header class="top"><div class="wrap brand-row"><button class="home" id="home" type="button"><span class="logo">∑</span><span>Toán 10 <small>CÔ QUẾ</small></span></button><nav class="topnav" aria-label="Điều hướng"><button id="navExams">Đề thi thử</button><button id="navBank">Chuyên đề</button><button id="navSources">Tài liệu</button></nav><span class="local">Tự học <span class="online-dot"></span></span></div></header>
+<main class="wrap">
+<section id="library">
+  <div class="hero"><div class="intro"><div class="eyebrow">TOÁN 9 · TUYỂN SINH 10</div><h1 id="title"></h1><p id="description"></p><div class="hero-actions"><button id="startPractice">Bắt đầu luyện tập</button><button class="hero-secondary" id="startExam">Làm đề thi thử</button></div></div><div class="hero-art" aria-hidden="true"><div class="math-tile tile-one">x²</div><div class="math-tile tile-two">Δ</div><div class="math-note"><span>HỆ THỨC VIÈTE</span><b>S = −b/a</b><b>P = c/a</b></div></div></div>
+  <div class="stats"><div><strong>5</strong><span>Đề thi thử</span></div><div><strong>20</strong><span>Bài luyện Viète</span></div><div><strong>19</strong><span>Tài liệu tham chiếu</span></div><div><strong>4</strong><span>Chế độ tự học</span></div></div>
+  <div class="section-head" id="libraryHead"><div><h2>Thư viện tự luyện</h2><p>Chọn đề hoặc chuyên đề phù hợp với mục tiêu hôm nay.</p></div></div>
+  <nav class="tabs" aria-label="Lọc thư viện"><button id="tabAll" class="active">Tất cả</button><button id="tabExams">Đề thi thử</button><button id="tabBank">Chuyên đề</button><button id="tabSources">19 đề tham chiếu</button></nav>
+  <div id="filterWrap" class="filters"><label>Tìm kiếm<input id="search" type="search" placeholder="Tên đề hoặc chủ đề"></label><label>Chủ đề<select id="topic"><option value="">Tất cả</option></select></label></div>
+  <div id="exams" class="grid"></div>
+  <section id="sourceCatalog" hidden><div class="notice">Danh mục các đề Word đã cung cấp, không sao chép toàn bộ đề gốc lên website. Mỗi đề có Bài 2 về phương trình bậc hai; mở lời giải Đề 1 để đối chiếu cùng tệp gốc.</div><div id="sources"></div></section>
+  <section id="d01" hidden><button id="closeD01" class="secondary">Đóng lời giải</button><h2>Lời giải Đề 1 – Lữ Gia</h2><p class="meta">Năm học 2025–2026 · dựa trên bản Word đã cung cấp · lời giải tự trình bày, hãy mở đề gốc để đối chiếu.</p><div id="d01Solutions"></div></section>
+  <section class="strategy"><h2>Học theo 3 bước</h2><div class="steps"><article><span>01</span><h3>Nắm kiến thức</h3><p>Xem công thức và lời giải trong Bài giảng.</p></article><article><span>02</span><h3>Luyện theo dạng</h3><p>Thử trước, sau đó mở gợi ý từng bước.</p></article><article><span>03</span><h3>Thi thử</h3><p>Làm bài có hẹn giờ rồi tự đối chiếu thang điểm.</p></article></div></section>
+</section>
+<section id="study" hidden><button id="back" class="secondary" type="button">Về thư viện</button><h1 id="examTitle"></h1><p id="source"></p><nav id="modes" aria-label="Chế độ học"></nav><div id="status" aria-live="polite"></div><div id="questions"></div><div id="actions"></div></section></main>
+<footer class="wrap footer"><strong>Ôn Toán 10 · Cô Quế</strong><span>Website tự học · Điểm tự chấm không phải kết quả thi chính thức.</span></footer></body></html>
